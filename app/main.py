@@ -2,6 +2,11 @@
 
 from dotenv import load_dotenv
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 load_dotenv(override=False)
 
 from app.cli import parse_args, write_json  # noqa: E402
